@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Vaibhav Panchal, AI/ML Developer at TestGrid, Gujarat, India. I test AI until it breaks, then make it hold up. Focus: LLM agents, RAG, evaluation, guardrails, vision." />
+<img src="assets/hero.svg" width="100%" alt="Vaibhav Panchal, AI Engineer: Agentic AI, LLM Systems &amp; Evaluation. AI/ML Developer at TestGrid, Gujarat, India. I test AI until it breaks, then make it hold up. Focus: LLM agents, RAG, evaluation, guardrails, vision." />
 
 <a href="https://portfolio-4gke.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg" /><img src="assets/link-portfolio-light.svg" width="152" alt="Portfolio" /></picture></a>
 <a href="https://portfolio-4gke.vercel.app/Vaibhav_Panchal_Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-resume-dark.svg" /><img src="assets/link-resume-light.svg" width="161" alt="Résumé PDF" /></picture></a>

@@ -34,7 +34,9 @@ OUT = ROOT / "assets"
 # --------------------------------------------------------------------------
 CONTENT = {
     "hero": {
-        "eyebrow": "AI/ML DEVELOPER · TESTGRID · GUJARAT, INDIA",
+        "eyebrow": "AI ENGINEER · AGENTIC AI, LLM SYSTEMS & EVALUATION",
+        # Spoken label for screen readers (the eyebrow is shown in caps).
+        "label": "AI Engineer: Agentic AI, LLM Systems & Evaluation",
         "name": "Vaibhav Panchal",
         "line1": "I test AI until it breaks,",
         "line2_pre": "then ",
@@ -300,7 +302,7 @@ def seeded(seed: int):
 def build_hero():
     W, H = 1000, 420
     c = CONTENT["hero"]
-    svg = Svg(W, H, f"{c['name']}. {c['eyebrow'].title()}. {c['line1']} "
+    svg = Svg(W, H, f"{c['name']}. {c['label']}. {c['line1']} "
                     f"{c['line2_pre']}{c['line2_em']}{c['line2_post']}")
     rand = seeded(7 * 9973)
     svg.defs.append(
