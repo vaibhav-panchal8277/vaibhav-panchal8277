@@ -5,6 +5,7 @@
 <a href="https://www.linkedin.com/in/vaibhav-panchal-7a2381221/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg" /><img src="assets/link-linkedin-light.svg" width="143" alt="LinkedIn" /></picture></a>
 <a href="https://medium.com/@vaibhavpanchal1808"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-medium-dark.svg" /><img src="assets/link-medium-light.svg" width="125" alt="Medium" /></picture></a>
 <a href="mailto:vaibhavpanchal1808@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg" /><img src="assets/link-email-light.svg" width="116" alt="Email" /></picture></a>
+<a href="https://linktr.ee/Vaibhav.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linktree-dark.svg" /><img src="assets/link-linktree-light.svg" width="143" alt="Linktree" /></picture></a>
 
 I work on **CoTester**, TestGrid's AI testing agent: the vision models that read a screen, and the testing that decides whether a new agent is ready to ship. Outside work I build LangGraph agents and RAG systems, and I measure them before I claim anything about them.
 
