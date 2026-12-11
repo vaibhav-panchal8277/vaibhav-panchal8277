@@ -50,7 +50,6 @@ CONTENT = {
         ("linkedin", "LinkedIn", "out"),
         ("medium", "Medium", "out"),
         ("email", "Email", "out"),
-        ("linktree", "Linktree", "out"),
         # Shown under the MESH and RAG cards, not in the top row.
         ("demo", "Live demo", "out"),
     ],
